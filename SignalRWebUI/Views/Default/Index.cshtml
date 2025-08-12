@@ -1,0 +1,19 @@
+﻿
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/UILayout/Index.cshtml";
+}
+
+
+
+@await Component.InvokeAsync("_DefaultSliderPartialComponent")
+
+@await Component.InvokeAsync("_DefaultOfferPartialComponent")
+
+@await Component.InvokeAsync("_DefaultAboutPartialComponent")
+@await Component.InvokeAsync("_DefaultOurMenuComponentPartial")
+@* @await Component.InvokeAsync("_DefaultBookATablePartialComponent") *@
+
+@await Html.PartialAsync("SendMessage.cshtml")
+@await Component.InvokeAsync("_DefaultTestimonialComponentPartial")
+@* @await Component.InvokeAsync("_DefaultBookATablePartialComponent") *@                                                  
